@@ -1,0 +1,14 @@
+{
+  "suppliers": [
+    {"name": "cloud-support-partner", "criticality": "critical", "access_level": "admin",
+     "last_review": "2026-09-10", "contract_end": "2027-09-30", "data_categories": ["customer", "logs"]},
+    {"name": "payroll-provider", "criticality": "high", "access_level": "api",
+     "last_review": "2025-02-01", "contract_end": "2026-12-31", "data_categories": ["employee"]},
+    {"name": "marketing-agency", "criticality": "low", "access_level": "read",
+     "last_review": null, "contract_end": "2027-03-01", "data_categories": ["public"]},
+    {"name": "monitoring-vendor", "criticality": "medium", "access_level": "write",
+     "last_review": "2026-11-20", "contract_end": "2027-02-10", "data_categories": []},
+    {"name": "old-backup-vendor", "criticality": "medium", "access_level": "read",
+     "last_review": "2024-05-01", "contract_end": "2026-10-01", "data_categories": ["logs"], "review_interval_days": 365}
+  ]
+}
